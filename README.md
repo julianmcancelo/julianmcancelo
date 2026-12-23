@@ -40,18 +40,17 @@
 
 ## Proyectos destacados
 
-### Bitácora Docente
-
-Aplicación móvil en Flutter para docentes: organiza instituciones, cursos, estudiantes, asistencias, actividades y calificaciones en un solo lugar. Repositorio privado.
+<table width="100%">
+<tr><td width="100" align="center"><img src="./assets/bitacora-docente.png" alt="Logo de Bitácora Docente" width="72" /></td><td><h3>Bitácora Docente</h3><p>Aplicación móvil en Flutter para docentes: organiza instituciones, cursos, estudiantes, asistencias, actividades y calificaciones en un solo lugar.</p><sub>Flutter · Repositorio privado</sub></td></tr>
+</table>
 
 ### Otros proyectos
 
-| Proyecto | Descripción | Tecnologías |
-| --- | --- | --- |
-| [Sigic](https://github.com/julianmcancelo/Sigic) | Gestión integral de colación y ceremonias: plataforma web, credencial QR, editor de anfiteatro y app móvil. | Next.js · React · Flutter |
-| [Transporte escolar PBA](https://github.com/julianmcancelo/transporte-escolar-pba) | Plataforma de gestión de habilitaciones de transporte escolar para Lanús, PBA. | .NET 9 · HTMX · AWS Lambda · DynamoDB |
-| [Google Wallet SDK](https://github.com/julianmcancelo/google-wallet) | Librería tipada para crear, firmar y emitir pases de Google Wallet en Node.js, Nest.js y React. | TypeScript · Open Source |
-
+<table width="100%">
+<tr><td width="100" align="center"><img src="https://raw.githubusercontent.com/julianmcancelo/Sigic/master/codigo/landing/assets/logo-sigic.png" alt="Logo de Sigic" width="70" /></td><td><strong><a href="https://github.com/julianmcancelo/Sigic">Sigic</a></strong><br />Gestión integral de colación y ceremonias: plataforma web, credencial QR, editor de anfiteatro y app móvil.<br /><sub>Next.js · React · Flutter</sub></td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/.NET_9-161B22?style=for-the-badge&amp;logo=dotnet&amp;logoColor=9165EC" alt=".NET 9" /></td><td><strong><a href="https://github.com/julianmcancelo/transporte-escolar-pba">Transporte escolar PBA</a></strong><br />Plataforma de gestión de habilitaciones de transporte escolar para Lanús, PBA.<br /><sub>.NET 9 · HTMX · AWS Lambda · DynamoDB</sub></td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/Wallet-161B22?style=for-the-badge&amp;logo=googlewallet&amp;logoColor=white" alt="Google Wallet" /></td><td><strong><a href="https://github.com/julianmcancelo/google-wallet">Google Wallet SDK</a></strong><br />Librería tipada para crear, firmar y emitir pases de Google Wallet en Node.js, Nest.js y React.<br /><sub>TypeScript · Open Source</sub></td></tr>
+</table>
 
 <div align="right"><a href="https://github.com/julianmcancelo?tab=repositories">Explorar todos los repositorios →</a></div>
 
