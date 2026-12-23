@@ -40,36 +40,18 @@
 
 ## Proyectos destacados
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/julianmcancelo/Sigic">Sigic ↗</a></h3>
-      <p>Sistema de Gestión Integral de Colación y Ceremonias: plataforma Next.js + React, API serverless, credencial QR, editor de anfiteatro y app Flutter.</p>
-      <img src="https://img.shields.io/badge/Next.js-202020?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/julianmcancelo/fullpack">Fullpack ↗</a></h3>
-      <p>Gestión integral de Mercado Libre: control de stock, ventas, logística con etiquetas, terminal de depósito web y app Android con escáner en ráfaga.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/julianmcancelo/recicla-sur">Recicla Sur ↗</a></h3>
-      <p>Ecosistema Integral de Reciclaje Comunitario, Economía Circular y Beneficios Locales desarrollado para el Desafío Beltrán 2026 ITB.</p>
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-      <img src="https://img.shields.io/badge/Flutter-7C3AED?style=flat-square" alt="Flutter" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/julianmcancelo/google-wallet">Google Wallet SDK ↗</a></h3>
-      <p>Librería tipada y 100% en español para crear, firmar y emitir pases de Google Wallet en Node.js, Next.js y React.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Open_Source-7C3AED?style=flat-square" alt="Open Source" />
-    </td>
-  </tr>
-</table>
+### Bitácora Docente
+
+Aplicación móvil en Flutter para docentes: organiza instituciones, cursos, estudiantes, asistencias, actividades y calificaciones en un solo lugar. Repositorio privado.
+
+### Otros proyectos
+
+| Proyecto | Descripción | Tecnologías |
+| --- | --- | --- |
+| [Sigic](https://github.com/julianmcancelo/Sigic) | Gestión integral de colación y ceremonias: plataforma web, credencial QR, editor de anfiteatro y app móvil. | Next.js · React · Flutter |
+| [Transporte escolar PBA](https://github.com/julianmcancelo/transporte-escolar-pba) | Plataforma de gestión de habilitaciones de transporte escolar para Lanús, PBA. | .NET 9 · HTMX · AWS Lambda · DynamoDB |
+| [Google Wallet SDK](https://github.com/julianmcancelo/google-wallet) | Librería tipada para crear, firmar y emitir pases de Google Wallet en Node.js, Nest.js y React. | TypeScript · Open Source |
+
 
 <div align="right"><a href="https://github.com/julianmcancelo?tab=repositories">Explorar todos los repositorios →</a></div>
 
